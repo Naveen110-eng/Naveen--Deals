@@ -1,1 +1,122 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen Deals</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <h1>WELCOME TO NAVEEN DEALS</h1>
+
+    <p>Find Best Products at Best Prices!</p>
+  
+<div class="search-box">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search products here..."
+    >
+    <button onclick="searchProducts()">Search</button>
+</div>
+
+
+    <h2>Our Categories</h2>
+  
+<div class="category-buttons">
+
+    <button onclick="filterCategory('all')">
+        All Products
+    </button>
+
+    <button onclick="filterCategory('electronics')">
+        Electronics
+    </button>
+
+    <button onclick="filterCategory('fashion')">
+        Fashion
+    </button>
+
+    <button onclick="filterCategory('home')">
+        Home & Kitchen
+    </button>
+
+    <button onclick="filterCategory('beauty')">
+        Beauty & Health
+    </button>
+
+</div>
+
+
+    
+  
+<h2>Featured Products</h2>
+
+
+<div class="product-container">
+
+    <div class="product-card" data-category="electronics">
+        <img src="https://images.unsplash.com/photo-1511709268805-9a7b7e9e9b4d?w=500" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>Price: ₹12,999</p>
+        <button onclick="viewProduct('Smartphone')">
+    View Details
+        </button>
+    </div>
+
+    <div class="product-card" data-category="electronics">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>Price: ₹1,999</p>
+        <button onclick="viewProduct('Smart Watch')">
+    View Details
+        </button>
+    </div>
+
+    <div class="product-card" data-category="electronics">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>Price: ₹999</p>
+        <button onclick="viewProduct('Headphones')">
+    View Details
+        </button>
+    </div>
+
+    <div class="product-card" data-category="fashion">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+        <h3>Sports Shoes</h3>
+        <p>Price: ₹1,499</p>
+        <button onclick="viewProduct('Shoes')">
+    View Details
+        </button>
+    </div>
+
+    <div class="product-card" data-category="home">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=500" alt="Home Decor">
+        <h3>Home Decor</h3>
+        <p>Price: ₹799</p>
+        <button onclick="viewProduct('Home Decor')">
+    View Details
+        </button>
+    </div>
+
+    <div class="product-card" data-category="beauty">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Beauty Product">
+        <h3>Beauty Product</h3>
+        <p>Price: ₹499</p>
+        <button onclick="viewProduct('Beauty Product')">
+    View Details
+        </button>
+    </div>
+
+</div>
+
+
+</div>
+
+
+<script src="Script.js"></script>
+</body>
+</html>
